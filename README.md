@@ -59,7 +59,7 @@ A collaborative learning project for students and small teams. The project inclu
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/alejandro-gonz%C3%A1lez-423a45440/)
+- [LinkedIn](https://www.linkedin.com/in/alejandro-de-jesus-gonzalez-mejia)
 - Email: jm8115692@gmail.com
 
 ---
